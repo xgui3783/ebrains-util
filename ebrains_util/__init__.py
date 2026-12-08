@@ -1,8 +1,17 @@
 import sys
+import warnings
 from io import BytesIO
 from pathlib import Path
 
 import click
+
+warnings.warn(
+    "ebrains_util is deprecated and no longer maintained. "
+    "Please migrate to 'nebrains-tools': pip install nebrains-tools "
+    "(https://github.com/xgui3783/nebrains-tools).",
+    DeprecationWarning,
+    stacklevel=2,
+)
 import requests
 from ebrains_drive import BucketApiClient
 

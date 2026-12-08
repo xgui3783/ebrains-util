@@ -5,7 +5,10 @@ setup(
     version="0.0.2",
     author="Xiao Gui",
     author_email="xgui3783@gmail.com",
-    description="ebrains util",
+    description="DEPRECATED - moved to 'nebrains-tools' (https://github.com/xgui3783/nebrains-tools)",
+    classifiers=[
+        "Development Status :: 7 - Inactive",
+    ],
     packages=find_packages(include=["ebrains_util", "ebrains_util.*"]),
     py_modules=['ebrains_util'],
     python_requires=">=3.7",

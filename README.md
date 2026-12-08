@@ -1,5 +1,16 @@
 # EBRAINS util
 
+> [!WARNING]
+> **This project is deprecated and no longer maintained.**
+>
+> It has moved to **[nebrains-tools](https://github.com/xgui3783/nebrains-tools)**. Please migrate:
+>
+> ```sh
+> pip install nebrains-tools
+> ```
+>
+> No further updates or fixes will be published here.
+
 ## Installation
 
 ```sh
